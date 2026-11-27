@@ -4,6 +4,29 @@ A modular, phase-built simulator for multi-agent reinforcement learning (MARL)
 drone wargaming. Physics, comms, domain randomization, and visualization are
 decoupled behind stable interfaces so each layer can be upgraded independently.
 
+<div align="center">
+
+<img src="docs/media/demo.gif" alt="Dexia 6-DOF 자율비행 및 360도 곡예 플립 시뮬레이터 데모" width="100%" />
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/media/flight_sim.png" alt="6-DOF 자율 웨이포인트 비행 시뮬레이터" width="100%" /><br/>
+      <sub><b>6-DOF 기하 오토파일럿 · 로터 추력 모니터링</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/media/acrobatic_flip.png" alt="360도 백플립/프론트플립 곡예 아레나" width="100%" /><br/>
+      <sub><b>360° 백플립·프론트플립 궤적 제어</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/media/dof6_dashboard.png" alt="6-DOF 물리 시뮬레이션 분석 대시보드" width="100%" /><br/>
+      <sub><b>6-DOF 자세·속도·추력 텔레메트리 대시보드</b></sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
 ---
 
 ## ⚠️ Runtime split: Python 3.13 (engine) + Python 3.12 venv (Ray)
